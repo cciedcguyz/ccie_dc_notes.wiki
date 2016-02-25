@@ -2,9 +2,9 @@
 
 Underlying rule is that a Switch will by default work in promiscuous mode which means it will process all the frames received. (Be it an 0xffff or any unicast mac unknown to it) whereas a router will process frames which has a known mac address (0xffff or its own MAC address).
 
-Also how will a l3 switch know how to do a l2 lookup or a l3 lookup. Thats based on the Ethernet D.MAC field. If the DMAC is broadcast (ARP Braodcast) or the switch's own mac address it does a L3 lookup/forwarding, if its broadcast (NON ARP  or any unknown unicast MAC address) it does a l2 lookup/forwarding.
+Also how will a l3 switch know how to do a l2 lookup or a l3 lookup. Thats based on the Ethernet D.MAC field. If the DMAC is broadcast (ARP Broadcast) or the switch's own mac address it does a L3 lookup/forwarding, if its broadcast (NON ARP  or any unknown unicast MAC address) it does a l2 lookup/forwarding.
 
-1). If you send a unicast frame from pc1 to pc2 and you consistently receive the frames on pc3 then its said to be a hub. Reason why it cannot be a switch is cauz the switch wil NOT flood the frames once it learns. So after initial transmissions you should NOT see the frames of pc1-pc2 in pc3.
+1). If you send a unicast frame from pc1 to pc2 and you consistently receive the frames on pc3 then its said to be a hub. Reason why it cannot be a switch is cauz the switch will NOT flood the frames once it learns. So after initial transmissions you should NOT see the frames of pc1-pc2 in pc3.
 
 2). Another way to find out with the help of 1 pc itself if its a hub or switch is based on the Duplex settings. If you configure Auto as the duplex settings in the pc and then see that it has become half duplex then it should most probably be  a hub because it cannot work in FULL duplex.. If its a Full Duplex then for sure its NOT a HUB.
 
