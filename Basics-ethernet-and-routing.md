@@ -1,3 +1,5 @@
+##Given a black Box to you to which you do not have access to its console or its configs. You are asked to find out if its a HUB/SWITCH/ROUTER. How do you go about solving this?  You are allowed to connect as many end hosts to the device and allowed to use tcpdump/packet crafting tools.
+
 ##### To answer the black box question we need to look at the very basics of ethernet forwarding:
 
 Underlying rule is that a Switch will by default work in promiscuous mode which means it will process all the frames received. (Be it an 0xffff or any unicast mac unknown to it) whereas a router will process frames which has a known mac address (0xffff or its own MAC address).
