@@ -13,4 +13,4 @@ Also how will a l3 switch know how to do a l2 lookup or a l3 lookup. Thats based
 4). How to narrow it down between a switch or a router: send a packet from a pc1 to pc2 with source mac as pc1 and a destination mac as pc2  and source ip as pc1 and destination ip as pc2. If the packet is received by pc2 then its a switch if its NOT received then its a router.
 
 
-![Black Box Topo](https://www.dropbox.com/s/w0tj8omsvwrg30p/blackbox.JPG?dl=0)
+![Black box topo](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/blackbox.JPG)
