@@ -1,4 +1,9 @@
-##Given a black Box to you to which you do not have access to its console or its configs. You are asked to find out if its a HUB/SWITCH/ROUTER. How do you go about solving this?  You are allowed to connect as many end hosts to the device and allowed to use tcpdump/packet crafting tools.
+####Question:
+
+    Given a black Box to you to which you do not have access to either its console or configs.
+    You are asked to find out if its a HUB/SWITCH/ROUTER. How do you go about solving this?
+    You are allowed to connect as many end hosts to the device and allowed to use
+    tcpdump/packet crafting tools.
 
 ##### To answer the black box question we need to look at the very basics of ethernet forwarding:
 
