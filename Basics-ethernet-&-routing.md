@@ -1,4 +1,4 @@
-## To answer the black box question we need to look at the very basics of ethernet forwarding:
+##### To answer the black box question we need to look at the very basics of ethernet forwarding:
 
 Underlying rule is that a Switch will by default work in promiscuous mode which means it will process all the frames received. (Be it an 0xffff or any unicast mac unknown to it) whereas a router will process frames which has a known mac address (0xffff or its own MAC address).
 
