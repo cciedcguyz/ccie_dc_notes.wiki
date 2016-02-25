@@ -11,3 +11,6 @@ Also how will a l3 switch know how to do a l2 lookup or a l3 lookup. Thats based
 3). How to find if its a Router or NOT. When you send a L2 & L3 broadcast and you do NOT receive it on the other pc then its either a Router or a switch with a vlan created on it which is not forwarding broadcasts beyond the source vlan.
 
 4). How to narrow it down between a switch or a router: send a packet from a pc1 to pc2 with source mac as pc1 and a destination mac as pc2  and source ip as pc1 and destination ip as pc2. If the packet is received by pc2 then its a switch if its NOT received then its a router.
+
+
+![Black Box Topo](https://www.dropbox.com/s/9c83fjwcgvf6h8x/Get%20Started%20with%20Dropbox.pdf?dl=0)
