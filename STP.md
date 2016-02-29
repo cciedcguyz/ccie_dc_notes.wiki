@@ -1,0 +1,1 @@
+![](file:///Users/ramvaidy/Downloads/stp.html)
