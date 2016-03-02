@@ -35,6 +35,16 @@ Designated port - originated the config BPDU
 
 if RB detect the topology change - it generate the Config BPDU with TCN flag set
 
+1-Mar cont
+-------------
+
+Switch which detect the toplogy change, it will generate the TCN BPDU and relay to neighbor switch, neighbor switch will send acknowledgement using config BPDU with TCA flag set
+
+once RB receive the TCN BPDU , it generate the config BPDU with TCN flag set , will send to all Non-RB
+
+
+
+
 
 
 
