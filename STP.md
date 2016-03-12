@@ -1,7 +1,8 @@
 #How is a loop created
 
     1)	When PC-1 sends a packet the SW1 and SW2 puts a mac entry of PC-1  
-    2)	PC-2 is receiving packets from both switches and reason is both switches doesn’t know each other exists  
+    2)	PC-2 is receiving packets from both switches and reason  
+        is both switches doesn’t know each other exists  
     3)	SW-1 will receive packet whoch was sent by PC-1 through SW-2 so the source 
         mac of PC-1 changes to port-2 creating mac table to flap continuously  
 
