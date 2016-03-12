@@ -19,7 +19,8 @@
     1)	Need to find the redundant links  
     2)	Logically block the reduntant port  
 
-    STP is used to achieve the above  and uses BPDU’s to discover the presence of redundant links  
+    STP is used to achieve the above  and uses BPDU’s to discover the presence 
+    of redundant links  
 
     Below are the different election process in stp convergence  
 
@@ -31,10 +32,12 @@
 
 #Election process
 
-    1)	All the switches will send BPDU with its own bridge id initially before root bridge is elected  
+    1)	All the switches will send BPDU with its own bridge id initially  
+        before root bridge is elected  
     2)	The lowest bridge ID becomes the root of the bridge  
     3)	All the other switches are non root bridge  
-    4)	Root port is elected on the non root bridge.the port with least cost to reach the root bridge is elected
+    4)	Root port is elected on the non root bridge.the port with least cost to  
+        reach the root bridge is elected
 
 #Election of root bridge  
     a)	root path cost  
