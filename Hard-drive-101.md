@@ -14,3 +14,14 @@
 * As serial technology and speeds increased industry started moving towards serial connectors again.
 * Now parallel connectors are EOL.
 
+**Hard drive interfaces:**
+
+* ATA/IDE - Advanced Technology attachment/Integrated Drive Electronics
+* SATA    - Serial ATA
+* SCSI    - Small Computer System Interface
+* SAS     - Serial Attached SCSI
+
+Hard drives can be placed inside the server attached to the motherboard or it can be placed outside the server hardware.
+
+
+
