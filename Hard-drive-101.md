@@ -5,3 +5,13 @@ Following are the Hard Drive types:
 Below are the differences between the two:
 
 ![Differences](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/HDD%20VS%20SSD.JPG)
+
+Hard Disk Connectors:
+
+
+* There are two types of connectors used in the hardware industry. 
+* Those are Serial and Parallel connectors. 
+* There used to be a time when serial was considered slow and the industry moved to parallel connectors. But there were problems with skew at high speeds in parallel which were significant issues. 
+* As serial technology and speeds increased industry started moving towards serial connectors again.
+* Now parallel connectors are EOL.
+
