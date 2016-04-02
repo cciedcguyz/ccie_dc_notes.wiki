@@ -23,5 +23,7 @@
 
 Hard drives can be placed inside the server attached to the motherboard or it can be placed outside the server hardware.
 
+![Differences](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Disk%20Market.JPG)
 
+![Differences](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Disk%20Market.JPG)
 
