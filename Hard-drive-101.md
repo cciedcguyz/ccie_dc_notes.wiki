@@ -1,13 +1,12 @@
-Following are the Hard Drive types:
+**Following are the Hard Drive types:**
 
 ![Hard Drive Types](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Drive%20Types.JPG)
 
-Below are the differences between the two:
+**Below are the differences between the two:**
 
 ![Differences](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/HDD%20VS%20SSD.JPG)
 
-Hard Disk Connectors:
-
+**Hard Disk Connectors:**
 
 * There are two types of connectors used in the hardware industry. 
 * Those are Serial and Parallel connectors. 
