@@ -41,4 +41,3 @@
 
 ![Placement](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Internal%20VS%20External.JPG)
 
-**External Hard drive to Server Hardware connectivity:** 
