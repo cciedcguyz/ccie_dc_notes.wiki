@@ -21,9 +21,20 @@
 * SCSI    - Small Computer System Interface
 * SAS     - Serial Attached SCSI
 
-Hard drives can be placed inside the server attached to the motherboard or it can be placed outside the server hardware.
+![Connectors](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Disk%20Connector%20Type.JPG)
 
-![Differences](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Disk%20Market.JPG)
+* These are the different types of hard drives for different market types. 
+* SCSI is targeted towards the enterprise market where as the ATA is targeted towards the consumer market.
+* SCSI are more expensive when compared to ATA.
 
-![Differences](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Disk%20Market.JPG)
+![Target Market](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Disk%20Market.JPG)
+
+** Hard Drive placement:
+
+* Hard drives can be placed inside the server attached to the motherboard or it can be placed outside the server hardware.
+
+* If its placed outside the server hardware then 
+
+
+![Placement](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Internal%20VS%20External.JPG)
 
