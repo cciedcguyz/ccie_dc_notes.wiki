@@ -29,12 +29,16 @@
 
 ![Target Market](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Disk%20Market.JPG)
 
-** Hard Drive placement:
+**Hard Drive placement:**
 
 * Hard drives can be placed inside the server attached to the motherboard or it can be placed outside the server hardware.
 
-* If its placed outside the server hardware then 
+* If its placed outside the server hardware then its called as external storage.
 
+* If external storage is used then we need a way for the server hardware to communicate with the external storage.
+
+* If the external storage is a small external drive it can be easy to connect to the server hardware.
 
 ![Placement](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Internal%20VS%20External.JPG)
 
+**External Hard drive to Server Hardware connectivity:** 
