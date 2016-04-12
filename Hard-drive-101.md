@@ -27,8 +27,6 @@
 * SCSI is targeted towards the enterprise market where as the ATA is targeted towards the consumer market.
 * SCSI are more expensive when compared to ATA.
 
-![Target Market](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/Hard%20Disk%20Market.JPG)
-
 **Hard Drive placement:**
 
 * Hard drives can be placed inside the server attached to the motherboard or it can be placed outside the server hardware.
