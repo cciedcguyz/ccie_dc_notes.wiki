@@ -23,4 +23,6 @@ Version control is completely different concept. This is used to track each chan
 
 **Question:**
 
-Does JBOD support physical redundancy?
+* Does JBOD support physical redundancy?
+* Am I safe if my enterprise only has physical redundancy?
+* Am I safe if my enterprise has only data backup and no physical redundancy?
