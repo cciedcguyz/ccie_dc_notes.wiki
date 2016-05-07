@@ -26,7 +26,7 @@ It depends on what type of data is being stored and how critical is the data to 
 
 http://www.acnc.com/blog/jbod-vs-raid-cost-effective-network-storage-options/
 
-Since we are from Networking industry we need to understand these terms properly before deep diving into storage
+Since we are from Networking industry we need to understand these [terms](https://github.com/cciedcguyz/ccie_dc_notes/wiki/Data-Redundancy-VS-Data-Backup-VS-Version-Control) properly before deep diving into storage
 
 
 
