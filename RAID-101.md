@@ -25,3 +25,11 @@ JBOD as the name suggests is "Just a Bunch of Disks" and is a NON-RAID architect
 It depends on what type of data is being stored and how critical is the data to your business. Refer to this link to choose the type of architecture that you need.
 
 http://www.acnc.com/blog/jbod-vs-raid-cost-effective-network-storage-options/
+
+Since we are from Networking industry we need to understand these terms properly before deep diving into storage
+
+
+
+Question?
+
+* I want to go for JBOD for my enterprise network. What are the basic services needed for me to recover in case of disaster. 
