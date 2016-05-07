@@ -23,4 +23,4 @@ Version control is completely different concept. This is used to track each chan
 
 **Question:**
 
-Does JBOD support physical redundancy.
+Does JBOD support physical redundancy?
