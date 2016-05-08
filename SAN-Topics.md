@@ -2,7 +2,7 @@
 
 [SCSI Overview](https://github.com/cciedcguyz/ccie_dc_notes/wiki/SCSI-Overview)
 
-SAN Components
+[SAN Components](https://github.com/cciedcguyz/ccie_dc_notes/wiki/SAN-Components)
 
 iSCSI (IP SAN)
 
