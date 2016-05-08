@@ -1,0 +1,1 @@
+SCSI stands for Small Computer Systems Interface
