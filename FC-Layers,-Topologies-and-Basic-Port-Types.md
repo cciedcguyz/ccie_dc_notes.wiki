@@ -14,21 +14,23 @@ FC is different from OSI or TCP/IP layering. It has its own layers starting from
 * FC Arbitrator Loop
 * FC Switched Fabric
 
-FC Point to Point:
+**FC Point to Point:**
 
 * The Initiator is directly connected to the Target
 * There is no Switch or Hub in between the Initiator and the Target.
 
-FC Arbitrator Loop:
+**FC Arbitrator Loop:**
 
 * This is like Half Duplex in Ethernet.
 * Only 1 device can access the network at a given time.
 * There are 2 kinds of FC-AL topology.
+
 1. FC Public Loop.
 2. FC Private Loop
 
-FC Public Loop: An arbitrated loop connected to a fabric (through an FL_port) is a public loop.
-FC Private Loop: An arbitrated loop with no fabric port (with only NL_ports) is a private loop.
+**FC Public Loop:** An arbitrated loop connected to a fabric (through an FL_port) is a public loop.
+
+**FC Private Loop:** An arbitrated loop with no fabric port (with only NL_ports) is a private loop.
 
 Note: FC Port Types are covered later
 
@@ -38,13 +40,14 @@ Note: FC Port Types are covered later
 * Here any device can talk to any device simultaneously.
 * Analogous to Full duplex in Ethernet world.
 
-Basic FC Port Types:
+**Basic FC Port Types:**
 
 FC Port Types are defined based on the FC Topology that is in Use.
 
-* N Port:  
+![FC Basic Port Types](https://raw.githubusercontent.com/wiki/cciedcguyz/ccie_dc_notes/FC%20Basic%20Port%20Types.JPG)
 
 Note: We are introducing only basic port types. As we see other advanced topics we will talk about more port types.
 
+### Pictorial View
 
 ![FC Port Types](http://blog.globalknowledge.com/wp-content/uploads/2012/06/fc-1.png)
