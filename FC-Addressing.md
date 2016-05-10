@@ -14,4 +14,24 @@ Based upon the FC device (Initiator/Target/FC switch) the WWN and WWPN are defin
 
 These are burnt in addresses and its size is 8 bytes.
 
-Why do we need WWNN and WWPN:
+You can find more about the WWN format in this [link](http://www.techworld.com/tutorial/storage/how-to-interpret-worldwide-names-156/)
+
+
+In the internet you will see lot of authors saying WWN is analogous to MAC addresses in the Ethernet world. We will explore how they are same and where they differ.
+
+How MAC and WWN are kind of similar:
+ 
+* WWN is similar to a MAC address as its a burnt in address
+* It is used to identify a device uniquely in the SAN similar to a MAC.
+
+How MAC and WWN are different:
+
+* WWN is NOT used when data is being forwarded. That is when you capture the FC data using wireshark and look into it you will NOT see any WWN.
+
+* This means WWN is NOT used for any encapsulation but in Ethernet MAC is used as an L2 encapsulation.
+
+Then Why do we need WWNN and WWPN?
+
+* The need for WWNN is NOT clear. It looks like the SAN world does NOT have a set standard like LAN world so each vendor has its own standards. So its NOT clear how WWNN is being used and the need.
+
+* WWPN is used for Zoning (will discuss later about zoning)
