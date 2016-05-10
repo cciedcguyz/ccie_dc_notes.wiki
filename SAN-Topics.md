@@ -6,9 +6,7 @@
 
 iSCSI (IP SAN)
 
-FC SAN
-
-FABRIC SERVICES
+[FC SAN] (https://github.com/cciedcguyz/ccie_dc_notes/wiki/FC SAN)
 
 FCOE SAN
 
