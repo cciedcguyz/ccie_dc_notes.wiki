@@ -19,6 +19,10 @@
 * The switch shares the FCNS database to the end hosts.
 * End Hosts do a Process Logins also called PLRI.
 * Now the end to end SCSI read/write can flow between the initiator and Targets.
+* Initiator send a SCSI write to the Target. The SCSI command is addressed to a LUN.
+* When the SCSI write is sent out of the Initiator the SCSI commands are addressed to the correct destination FC-ID.
+* The Fabric switch receives the FC frame and routes it through the fabric using the Domain-ID of the Destination FC-ID.
+* The frame eventually reaches the Target.
 
 ###Different Fabric Services are:
 * Principal Switch Election and Domain ID assignment.
