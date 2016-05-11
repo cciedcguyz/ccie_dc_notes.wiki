@@ -2,4 +2,4 @@
 
 [Basics of Ethernet and routing](https://github.com/cciedcguyz/ccie_dc_notes/wiki/Basics-ethernet-and-routing)
 
-[CCIE Storage](https://github.com/cciedcguyz/ccie_dc_notes/wiki/CCIE-Storage)
+[CCIE DC Storage](https://github.com/cciedcguyz/ccie_dc_notes/wiki/CCIE-DC-Storage)
