@@ -16,7 +16,7 @@ Based upon the FC device (Initiator/Target/FC switch) the WWN and WWPN are defin
 
 These are burnt in addresses and its size is 8 bytes.
 
-You can find more about the WWN format in this [link](http://www.techworld.com/tutorial/storage/how-to-interpret-worldwide-names-156/)
+You can find more about the WWN format in this **[link](http://www.techworld.com/tutorial/storage/how-to-interpret-worldwide-names-156/)**
 
 
 In the internet you will see lot of authors saying WWN is analogous to MAC addresses in the Ethernet world. We will explore how they are same and where they differ.
