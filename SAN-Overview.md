@@ -20,6 +20,8 @@ With this requirement the SAN industry could NOT rely on the traditional Etherne
 * High Speed (4G,8G,16G)
 * NOT Lossy
 
+**To know more about why FC was chosen for SAN rather than Ethernet click [here](http://blog.globalknowledge.com/technology/cisco/routing-switching/ethernet-switching-vs-fiber-channel-switching/)**
+
 **Why Ethernet is also being used these days for SAN?**
 
 * The Ethernet Industry was stuck in 1G for a long time and eventually high speed Ethernet matured in the industry and now it supports 10G,40G,100G etc.
