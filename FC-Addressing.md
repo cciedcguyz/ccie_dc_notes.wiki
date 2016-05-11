@@ -3,6 +3,8 @@
 * World Wide Name (WWN)
 * Fiber Channel - ID (FC-ID)
 
+##WWN:
+
 **World Wide Names can be classified further:**
 
 * World Wide Node Name
@@ -37,3 +39,25 @@ In the internet you will see lot of authors saying WWN is analogous to MAC addre
 * WWPN is used for Zoning (will discuss later about zoning)
 
 **Remember: WWNN or WWPN is NOT used when data is being forwarded in the data frame**
+
+##FCID:
+
+* FCID stands for Fiber Channel ID
+* Its analogous to IP address in the LAN world
+* Its a logical address
+* Each port in a HBA will be assigned with a FCID in other words each WWPN will get a FC-ID
+
+How is FC-ID assigned?
+
+* FC-ID is assigned by the Fabric.
+* Each host when it boots up needs to register with the Fabric.
+* It is during this time that the FCID is assigned.
+* FCID is assigned by the Fabric switch to which the Host is connected.
+
+Who assigns FC-ID in a FC-p2p topology?
+
+* The hosts try to register in the fabric and they fail as there is no fabric in this topo.
+* When they fail each host assigns a FC-ID automatically to itself. (Similar to AUTO IP in windows)
+
+###FC-ID Format:
+
