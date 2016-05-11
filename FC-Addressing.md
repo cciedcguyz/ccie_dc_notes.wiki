@@ -61,3 +61,32 @@ Who assigns FC-ID in a FC-p2p topology?
 
 ###FC-ID Format:
 
+* FC-ID is 3 bytes in length
+* 1st Byte: Domain-ID
+* 2nd Byte: Area-ID
+* 3rd Byte: Port-ID
+
+**Based upon the topology in use the FC-ID changes**
+
+* Domain-ID: Domain-ID is the ID of the switch that assigns the FC-ID to the host.
+
+* For FC-SF: Area-ID is always zero
+
+* For FC-AL: Area-ID of all the ports that are in the same loop is same and is NON-Zero.
+
+* Port-ID: Port-ID is the one that is assigned to each port. Its unique for each N Port.
+
+**Remember:**
+
+* Via each F Port only 1 FC-ID is assigned by default.
+* Via each FL Port more than 1 FC-ID can be assigned.
+* If we want more than 1 FC-ID to be assigned via a F-Port then we have to enable NPIV (Discussed later).
+
+**How is FC-ID used in FC?**
+
+* FC-ID is the one that is used to route the traffic across the SAN.
+* The data frames contain the source and destination FC-ID.
+* Each switch in the fabric receives the data frame and routes it based on the Domain-ID present in the FC-ID
+* Once the frame reaches the last Hop switch it routes it using the unique port-id present in the FC-ID.
+
+
