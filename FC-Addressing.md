@@ -47,14 +47,14 @@ In the internet you will see lot of authors saying WWN is analogous to MAC addre
 * Its a logical address
 * Each port in a HBA will be assigned with a FCID in other words each WWPN will get a FC-ID
 
-How is FC-ID assigned?
+**How is FC-ID assigned?**
 
 * FC-ID is assigned by the Fabric.
 * Each host when it boots up needs to register with the Fabric.
 * It is during this time that the FCID is assigned.
 * FCID is assigned by the Fabric switch to which the Host is connected.
 
-Who assigns FC-ID in a FC-p2p topology?
+**Who assigns FC-ID in a FC-p2p topology?**
 
 * The hosts try to register in the fabric and they fail as there is no fabric in this topo.
 * When they fail each host assigns a FC-ID automatically to itself. (Similar to AUTO IP in windows)
