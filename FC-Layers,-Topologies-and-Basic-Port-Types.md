@@ -1,6 +1,6 @@
 Why Fiber Channel was selected for SAN?
 
-To known why FC for SAN and to why Ethernet is also becoming popular for SAN click **[here]**(https://github.com/cciedcguyz/ccie_dc_notes/wiki/SAN-Overview).
+To known why FC for SAN and to why Ethernet is also becoming popular for SAN click **[here](https://github.com/cciedcguyz/ccie_dc_notes/wiki/SAN-Overview).**
 
 To get a overall understanding refer to this excellent **[tutorial](https://www.iol.unh.edu/testing/storage/fc/tutorial).**
 
