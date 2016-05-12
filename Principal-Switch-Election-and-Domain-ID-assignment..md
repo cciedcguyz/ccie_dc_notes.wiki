@@ -10,3 +10,10 @@
 
 * Priority 1 has the highest priority. Value 255 is accepted from other switches, but cannot be locally configured.
 
+###Domain ID assignment:
+
+Note: VSANS will be covered later.
+
+* Domain IDs uniquely identify a switch in a VSAN.
+* A switch may have different domain IDs in different VSANs.
+* The domain ID is part of the overall FC ID.
