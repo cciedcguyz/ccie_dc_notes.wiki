@@ -10,6 +10,8 @@
 
 * Priority 1 has the highest priority. Value 255 is accepted from other switches, but cannot be locally configured.
 
+* The rest of the switches which were NOT selected as principal switch are called as **sub-ordinate** switches.
+
 ###Domain ID assignment:
 
 Note: VSANS will be covered later.
