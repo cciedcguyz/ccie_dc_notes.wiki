@@ -48,12 +48,37 @@ The Domain ID that the subordinate switch requests to the Principal Switch is ca
 
 **What is received Domain-ID?**
 
-* The principal switch checks whether the requested Domain ID is available or NOT. 
+* The principal switch checks whether the requested Domain ID is available or NOT (Allowed List described later). 
 * If its available it assigns the same or else it assigns any thing that is available.
-* Whatever is the Domain ID that was assigned by the Principal switch is called as Rececived Domain ID by the Subordinate Switch.
+* Whatever is the Domain ID that was assigned by the Principal switch is called as Received Domain ID by the Subordinate Switch.
+
+**What is Assigned Domain-ID?**
+
+* The terms Assigned Domain-ID is used from the Principal Switch perspective. It is the same as Received Domain ID which is the name given from the Subordinate switch's perspective.
 
 **What is Allowed Domain ID List?**
 
-Conditions of the 
+* Each switch in a Fabric has a Allowed ID list.
+* By default, the valid range for an assigned domain ID list is from 1 to 239.
+* If you configure an allowed list on one switch in the fabric, it is recommended that you configure the same list in all other switches in the fabric to ensure consistency.
+* If NOT configure on one switch and distribute it across all the switches in the fabric using Cisco Fabric Services (CFS) feature.
+
+**When/Where is Allowed ID List used?**
+
+* If this switch is a principal switch, all the currently assigned domain IDs must be in the allowed list.
+* If this switch is a subordinate switch, the local runtime domain ID must be in the allowed list.
+* The locally configured domain ID of the switch must be in the allowed list.
+
+**Now lets understand how the preferred and Static affects the switch with respect to Domain ID and how everything works in conjunction:**
+
+* When the received domain ID is not within the allowed list, the requested domain ID becomes the runtime domain ID and all interfaces on that VSAN are isolated.
+
+* When the assigned and requested domain IDs are the same, the preferred and static options are not relevant, and the assigned domain ID becomes the runtime domain ID.
+
+**When the assigned and requested domain IDs are different, the following cases apply:**
+
+– If the configured type is static, the assigned domain ID is discarded, all local interfaces are isolated, and the local switch assigns itself the configured domain ID, which becomes the runtime domain ID.
+
+– If the configured type is preferred, the local switch accepts the domain ID assigned by the principal switch and the assigned domain ID becomes the runtime domain ID.
 
 
