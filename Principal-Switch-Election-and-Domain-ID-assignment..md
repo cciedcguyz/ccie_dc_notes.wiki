@@ -81,4 +81,6 @@ The Domain ID that the subordinate switch requests to the Principal Switch is ca
 
 – If the configured type is preferred, the local switch accepts the domain ID assigned by the principal switch and the assigned domain ID becomes the runtime domain ID.
 
+# Diagram for Understanding how this works:
 
+![Diagram](http://www.cisco.com/c/dam/en/us/td/i/000001-100000/75001-80000/79001-80000/79954.ps/_jcr_content/renditions/79954.jpg)
