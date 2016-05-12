@@ -25,7 +25,7 @@
 * The frame eventually reaches the Target.
 
 ###Different Fabric Services are:
-* Principal Switch Election and Domain ID assignment.
+* [Principal Switch Election and Domain ID assignment](https://github.com/cciedcguyz/ccie_dc_notes/wiki/Principal-Switch-Election-and-Domain-ID-assignment.)
 * FSPF
 * FLOGI
 * PLOGI
