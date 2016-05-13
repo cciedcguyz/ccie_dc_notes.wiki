@@ -81,6 +81,4 @@ The Domain ID that the subordinate switch requests to the Principal Switch is ca
 
 – If the configured type is preferred, the local switch accepts the domain ID assigned by the principal switch and the assigned domain ID becomes the runtime domain ID.
 
-# Diagram for Understanding how this works:
-
-![Diagram](http://www.cisco.com/c/dam/en/us/td/i/000001-100000/75001-80000/79001-80000/79954.ps/_jcr_content/renditions/79954.jpg)
+To know more about how this works in Cisco N5K you can refer to this **[config guide](http://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus5000/sw/configuration/guide/cli/CLIConfigurationGuide/domn.html)**
