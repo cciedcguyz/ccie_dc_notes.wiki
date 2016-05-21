@@ -45,11 +45,24 @@ STP/RSTP uses 802.3 frame format.
 
 **3). Why is FCS needed?**
 
+* Its a error detection mechanism in Ethernet.
+* The FCS field contains a number that is calculated by the source node based on the data in the frame.
+* This number is added to the end of a frame that is sent. 
+* When the destination node receives the frame the FCS number is recalculated and compared with the FCS number included in the frame.
+* If the two numbers are different, an error is assumed and the frame is discarded. 
+* Its not an error correction mechanism where if an error is detected there is NO retransmission by the ethernet layer. Retransmissions are handled by upper layers like TCP.
+
 **4). What is CRC?**
+
+* Stands for Cyclic Redundancy Check
+* By far the most popular FCS algorithm is a cyclic redundancy check (CRC), used in Ethernet and other IEEE 802 protocols.
 
 5). Why are Checksums needed in each of the layer 2/layer3/layer 4.
 
+
 6). What are the different types of Ethernet Frames?
+
+Refer to answer 1.
 
 7). What is Preamble needed?
 
