@@ -1,4 +1,4 @@
-1). What is CSMA/CD.
+1). What is CSMA/CD?
 
 2). How are collisions detected?
 
