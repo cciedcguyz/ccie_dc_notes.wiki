@@ -19,7 +19,7 @@ Explanation:
 
 * This convention allows software to determine whether a frame is an Ethernet II frame or an IEEE 802.3 frame, allowing the coexistence of both standards on the same physical medium.
 
-**2). If the Ethernet Frame has Type then how is Length calculated in the layer 2. AKA how does a switch find out that this is a jumbo frame and drops it.**
+**2). If the Ethernet Frame has Type then how is Length calculated in the layer 2.**
 
 When used as EtherType (Ethernet II Frame), the length of the frame is determined by the location of the interpacket gap and valid frame check sequence (FCS).
 
@@ -111,4 +111,9 @@ Yes. FCS is included as part of the Frame Length.
 
 **13). What are super jumbo frames?**
 
-* Super jumbo frames (SJFs) are generally considered to be frames that have a payload size of over 9000 bytes
+* Super jumbo frames (SJFs) are generally considered to be frames that have a payload size of over 9000 bytes.
+
+**14). How does a switch find out that this is a jumbo frame and drops it.**
+
+* There is a EtherType field for a jumbo frame to identify jumbo frame.
+* If it does'nt support it it will drop I guess (not sure).
