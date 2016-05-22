@@ -8,4 +8,4 @@
 
 5. [MAC Basics](https://github.com/cciedcguyz/ccie_dc_notes/wiki/MAC-address-basics)
 
-5. [ARP/RARP/PROXY/Gratuitous/Promiscous ARP](https://github.com/cciedcguyz/ccie_dc_notes/wiki/ARP-Basics)
+5. [ARP/RARP/PROXY/Gratuitous ARP](https://github.com/cciedcguyz/ccie_dc_notes/wiki/ARP-Basics)
