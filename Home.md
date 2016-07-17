@@ -4,4 +4,4 @@
 
 [Networking Interview Questions](https://github.com/cciedcguyz/ccie_dc_notes/wiki/NW-Interview-Questions)
 
-[Scripting interview Questions](https://github.com/cciedcguyz/ccie_dc_notes/wiki/Programming-Questions-for-Test-Engineer-Interviews)
+[Scripting interview Questions](https://github.com/cciedcguyz/ccie_dc_notes/wiki/Scripting-Questions-for-Test-Engineer-Interviews)
