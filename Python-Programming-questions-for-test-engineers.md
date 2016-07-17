@@ -1,7 +1,8 @@
 
-Lists and strings:
+###**Lists and strings:**
 
-1). Write a program to print the permutations of a list.
+1a). Write a program to print the permutations of a list. (hint: Use loops + recursion) 
+1b). Try to find a package/libary which does this permutations for you.    
 
 2). Write a program to delete duplicate elements of a list without using sets.
 
@@ -22,6 +23,8 @@ Lists and strings:
 10). Remove all occurrences of an element from a list. (using filter)
 
 11) . Convert a list of positive integers to a list of negative integers. Example: [1,2,3] will be converted to [-1,-2,-3]
+
+### **Python Sets:**
 
 
 
