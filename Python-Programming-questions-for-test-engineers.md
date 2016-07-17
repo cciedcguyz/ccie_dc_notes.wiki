@@ -2,6 +2,7 @@
 ###**Lists and strings:**
 
 1a). Write a program to print the permutations of a list. (hint: Use loops + recursion) 
+
 1b). Try to find a package/libary which does this permutations for you.    
 
 2). Write a program to delete duplicate elements of a list without using sets.
