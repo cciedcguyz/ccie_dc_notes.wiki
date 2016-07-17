@@ -17,3 +17,13 @@
 9). In a python list can you assign a value to the list using the index if the index does NOT exist before. (The list exists but the ith index that you are creating does not exist yet).
 
 10). When will you use a python dictionary.
+
+11). What are sets. What are their uses in python.
+
+ans).  Common uses include membership testing, removing duplicates from a sequence, and computing mathematical operations such as intersection, union, difference, and symmetric difference.
+
+12). Can we do indexing and slicing in sets?
+
+ans). No Both are not supported.
+
+13). Difference between sets and frozen sets.
