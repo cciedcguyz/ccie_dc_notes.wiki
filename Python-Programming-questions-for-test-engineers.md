@@ -27,7 +27,17 @@
 
 ### **Python Sets:**
 
+1). Remove duplicate elements from a list
 
+2). Take 2 random lists. Print elements that are present in both the lists.
+
+3). Take 2 random lists. Print elements that are present in A but NOT in B.
+
+4). Take 2 random lists. Print elements that are present in B but NOT in A.
+
+5). Take 2 random lists, merge them into one and make sure you remove duplicates from it.
+
+6). Take 2 random lists. Create a list which contains all the elements of both the lists except the ones that were present in both the lists.
 
 
 
