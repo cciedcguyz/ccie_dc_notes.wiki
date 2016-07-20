@@ -30,4 +30,4 @@ ans). No Both are not supported.
 
 14). What are decorators.
 
-15). How do you initialize a dictionary to a default value.
+15). How do you initialize a dictionary to a default value. (Hint: Use collections modules)
