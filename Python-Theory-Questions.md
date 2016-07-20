@@ -10,7 +10,7 @@
 
 6). What are iterators. Give an example of pythons inbuilt iterators.
 
-7). What are generators and when will you use them.
+7). What are generators and when will you use them. Elaborate on what are the benefits of using generators.
 
 8). What are list comprehensions.
 
@@ -27,3 +27,7 @@ ans).  Common uses include membership testing, removing duplicates from a sequen
 ans). No Both are not supported.
 
 13). Difference between sets and frozen sets.
+
+14). What are decorators.
+
+15). How do you initialize a dictionary to a default value.
