@@ -40,4 +40,12 @@
 6). Take 2 random lists. Create a list which contains all the elements of both the lists except the ones that were present in both the lists.
 
 
+More List program:
 
+1). Write a function which takes 2 arguments as inputs. The first argument is an integer and the second argument is a list of numbers. The function should return a list of tuples where each tuple is the pair of numbers which will sum up to the integer given.
+
+Example: a = 10 and b = [1,9,2,3,7,6,5] a and b are the input and the result should be [(1,9), (3,7)]
+
+2). Write a function which takes 2 arguments as inputs. The first argument is an integer and the second argument is a list of sorted numbers. The function should return a list in which the integer is inserted and the list must be sorted.
+
+Example: a = 4 and b = [1,2,5,6] and the result should be [1,2,4,5,6]
