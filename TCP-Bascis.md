@@ -6,7 +6,7 @@
 
 [TCP Flow Control]
 
-[TCP Options]
+[TCP Options](https://github.com/cciedcguyz/ccie_dc_notes/wiki/TCP-Options/)
 
 [TCP 3 way and 4 way handshake]
 
