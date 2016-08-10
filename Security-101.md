@@ -9,10 +9,10 @@ What are the different attacks possible?
 
 What are the different ways of securing a network?
 
-a). Using Firewall.
-b). Using ACL.
-c). Intrusion Prevention.
-d). Intrusion Detection.
-e). Deep Packet Inspection.
-f). VPN
-g). Proxy Servers.
+* Using Firewall.
+* Using ACL.
+* Intrusion Prevention.
+* Intrusion Detection.
+* Deep Packet Inspection.
+* VPNs.
+* Proxy Servers.
