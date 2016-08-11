@@ -26,3 +26,4 @@
 * As of today the most predominant site-site VPN is IPSEC.
 * SSL based site-site VPNS are not a standard.
 
+[What is the Difference between IPSEC and SSL?](https://github.com/cciedcguyz/ccie_dc_notes/wiki/IPSEC VS SSL)
