@@ -14,5 +14,5 @@ What are the different ways of securing a network?
 * Intrusion Prevention.
 * Intrusion Detection.
 * Deep Packet Inspection.
-* VPNs.
+* [VPNs.](https://github.com/cciedcguyz/ccie_dc_notes/wiki/VPNS)
 * Proxy Servers.
