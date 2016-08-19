@@ -17,6 +17,8 @@
 
 7). Write a program to reverse only the last 5 characters of the string ‘I am happy’
 
+You will have to display 'yppa' in the output
+
 8). Remove first occurrence of an element from a list
 
 9). Remove all occurrences of an element from a list. (using list comprehensions)
