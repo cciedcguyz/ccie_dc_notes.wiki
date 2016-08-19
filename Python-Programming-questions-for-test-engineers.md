@@ -11,7 +11,7 @@
 
 4). Write a program to reverse the string with and without slices.
 
-5). Write a program to convert a list of elements to string. (hint: join)
+5). Write a program to convert a list of strings to string. (hint: join)
 
 6). Write a program to convert a string into list of strings. (hint: split)
 
