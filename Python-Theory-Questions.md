@@ -39,3 +39,7 @@ ans. Refer to this blog for a good explanation.
 http://treyhunner.com/2015/12/python-list-comprehensions-now-in-color/
 
 
+17). What is lambda function in python and why is it needed?
+
+https://pythonconquerstheuniverse.wordpress.com/2011/08/29/lambda_tutorial/
+
