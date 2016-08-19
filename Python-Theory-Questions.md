@@ -31,3 +31,11 @@ ans). No Both are not supported.
 14). What are decorators.
 
 15). How do you initialize a dictionary to a default value. (Hint: Use collections modules)
+
+16). Is comprehension only for lists or applicable for some other python data type as well.
+
+ans. Refer to this blog for a good explanation.
+
+http://treyhunner.com/2015/12/python-list-comprehensions-now-in-color/
+
+
