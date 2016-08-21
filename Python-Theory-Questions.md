@@ -12,6 +12,11 @@
 
 7). What are generators and when will you use them. Elaborate on what are the benefits of using generators.
 
+Read this blog to know more about the usage.
+
+https://jeffknupp.com/blog/2013/04/07/improve-your-python-yield-and-generators-explained/
+
+
 8). What are list comprehensions.
 
 9). In a python list can you assign a value to the list using the index if the index does NOT exist before. (The list exists but the ith index that you are creating does not exist yet).
