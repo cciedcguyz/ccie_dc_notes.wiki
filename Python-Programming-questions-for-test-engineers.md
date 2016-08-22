@@ -55,3 +55,6 @@ Example: a = 4 and b = [1,2,5,6] and the result should be [1,2,4,5,6]
 3). You have a sorted list say lst = [1,2,5,6,9,11,12,14]. You are given 2 arguments. The first argument is some number that is present in the list. Lets say key = 9 and the second argument is count = 3. Now you will have to return a list with the length equal to count. The returned list is nothing but the numbers that are closest to the key (In this case 9).
 
 Example. If count is 1 it should return 11. If count is 2 it should return [11,6]. If there are more than 1 number that matches then you can choose to return any 1 if the count is reached. lets say count is 2 and you match 6 as well as 12 for the 2nd number then you can consider either of the number.  
+
+4). How to group files that has different extensions. Write a program for the same.
+
