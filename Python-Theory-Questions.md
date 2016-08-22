@@ -48,3 +48,6 @@ http://treyhunner.com/2015/12/python-list-comprehensions-now-in-color/
 
 https://pythonconquerstheuniverse.wordpress.com/2011/08/29/lambda_tutorial/
 
+18). How to break out of list comprehension if you match something.
+
+19). Say you read a file from json and dumps back to json will both file be same and if its different how can we have it same like before loading the json file
