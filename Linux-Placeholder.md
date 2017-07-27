@@ -3,7 +3,7 @@ This is the main page which we will maintain for linux related fundamentals.
 
 About the linux distros:
 
-http://www.linux.org/threads/about-the-distros.4680/
+https://www.linux.org/threads/about-the-distros.9112/
 
 There are many forms of Linux. Each form is called a distribution (distro) or a flavor (this is rare). Linux distros are classified by the package manager they use, the standard software they ship with, and the distro they have forked. The first and third points are the most important in classification. For instance, Ubuntu is a Debian system because it uses the Debian installation files and it is a branch off of Debian Linux.
 
