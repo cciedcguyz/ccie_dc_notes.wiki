@@ -10,4 +10,4 @@
 
 6. [ARP/RARP/PROXY/Gratuitous ARP](https://github.com/cciedcguyz/ccie_dc_notes/wiki/ARP-Basics)
 
-7. [TCP] (https://github.com/cciedcguyz/ccie_dc_notes/wiki/TCP-Bascis)
+7. [TCP](https://github.com/cciedcguyz/ccie_dc_notes/wiki/TCP-Bascis)
