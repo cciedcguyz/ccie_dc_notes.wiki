@@ -1,5 +1,5 @@
 
-###**Lists and strings:**
+### **Lists and strings:**
 
 1a). Write a program to print the permutations of a list. (hint: Use loops + recursion) 
 
